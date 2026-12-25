@@ -1,0 +1,5 @@
+import { NavLink, Outlet } from 'react-router-dom';
+
+export function ArcadeLayout() {
+  return <div className="arcade-shell"><a className="skip-link" href="#main-content">Skip to content</a><header className="site-header"><NavLink className="brand" to="/" aria-label="Aurora Arcade home"><span className="brand-mark" aria-hidden="true">A</span><span>AURORA<span className="brand-light"> ARCADE</span></span></NavLink><nav className="main-nav" aria-label="Main navigation"><NavLink to="/" end>Home</NavLink><NavLink to="/games">Games</NavLink><NavLink to="/our-little-world-preview" className="world-link"><span aria-hidden="true">✧</span> Our Little World <span className="soon-tag">LATER</span></NavLink></nav><span className="header-status"><i aria-hidden="true" /> ARCADE OPEN</span></header><div id="main-content" tabIndex={-1}><Outlet /></div><footer className="site-footer"><NavLink className="footer-brand" to="/">✦ AURORA ARCADE</NavLink><span>A small place for big play.</span><a href="/birthday.html">Birthday world <span aria-hidden="true">↗</span></a></footer></div>;
+}

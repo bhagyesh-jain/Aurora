@@ -1,0 +1,2 @@
+import { $ } from './utils.js'; import { confetti } from './effects.js';
+export function initCake(){const blow=()=>{const cake=$('#cake-wrap');if(cake.classList.contains('blown'))return;cake.classList.add('blown');$('#cake-hint').textContent='Wish officially sent into the universe.';$('#final-message').classList.add('show');$('#restart').hidden=false;confetti();};$('#cake-wrap').onclick=blow;$('#cake-wrap').onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();blow()}};$('#restart').onclick=()=>location.reload();}
